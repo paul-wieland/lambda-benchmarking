@@ -1,0 +1,12 @@
+{
+  "name": "lambda-ts",
+  "version": "1.0.0",
+  "main": "dist/handler.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/handler.ts --bundle --platform=node --target=node18 --outfile=dist/handler.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0"
+  }
+}
